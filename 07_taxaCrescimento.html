@@ -1,0 +1,25 @@
+<meta charset="UTF-8">
+<script>
+    /*
+    PROBLEMA: TAXA DE CRESCIMENTO POPULACIONAL
+    Supondo que a população de um país seja da ordem de 80000 habitantes, com uma taxa anual de crescimento de 3%, identifique quantos anos serão necessários para que o número de habitandes atinja 200000 habitantes.
+    */
+
+    //ENTRADA
+
+    let population=80000;
+    let rate=0.03;
+    let goal=200000;
+
+    //PROCESSAMENTO
+
+    for(let i=1;population<goal;i++){
+        population=population+(population*rate);
+        if(population>=goal){
+            console.log(i);
+        }
+    }
+
+    //SAÍDA
+
+</script>

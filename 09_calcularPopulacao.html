@@ -1,0 +1,29 @@
+<meta charset="UTF-8">
+<script>
+    /*
+    PROBLEMA: CALCULAR POPULAÇÃO
+    Considere que a população de uma cidade seja de 50000 habitantes, crescendo 1,5% ao ano. Apresente em tela a população prevista para um prazo de 5 anos e um prazo de 10 anos. Apresente os dados em tela.
+    */
+
+    //ENTRADA
+
+    let pessoas = 50000;
+    let taxa = 0.015;
+    let pessoas2 = 50000;
+
+    //PROCESSAMENTO
+
+    for (let i = 0; i < 5; i++) {
+        pessoas = pessoas + (pessoas * taxa);
+
+    }
+    for (let i = 0; i < 10; i++) {
+        pessoas2 = pessoas2 + (pessoas2 * taxa);
+
+    }
+    console.log(pessoas.toFixed(0));
+    console.log(pessoas2.toFixed(0));
+
+    //SAÍDA
+
+</script>
